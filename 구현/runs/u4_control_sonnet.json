@@ -1,0 +1,49 @@
+{
+ "signal_times": {
+  "n": 405,
+  "best_sum": 216.56,
+  "best_pos": 0.98,
+  "per_knob": {
+   "beta_wind=0.5": -44.41,
+   "beta_wind=1.15": -45.97,
+   "sigma_wind=2.5": -17.74,
+   "beta_demand=0.9": -1475.89,
+   "beta_demand=1.1": -367.22,
+   "p_typhoon=0.3": -0.5,
+   "soc_floor=0.25": -29.21,
+   "soc_floor=0.5": -456.36,
+   "soc_cap=0.6": -67.61,
+   "soc_cap=0.3": -99.69,
+   "w_absorb=3.0": -1.04,
+   "res_add=60.0": -482.53,
+   "res_add=150.0": -3207.16,
+   "combo_surplus": -55.89,
+   "combo_shortage": -2875.33,
+   "combo_typhoon": -1794.29
+  }
+ },
+ "random_times": {
+  "n": 405,
+  "best_sum": 252.75,
+  "best_pos": 0.965,
+  "per_knob": {
+   "beta_wind=0.5": -16.98,
+   "beta_wind=1.15": -77.94,
+   "sigma_wind=2.5": -0.29,
+   "beta_demand=0.9": -1540.42,
+   "beta_demand=1.1": -283.33,
+   "p_typhoon=0.3": 19.27,
+   "soc_floor=0.25": -58.12,
+   "soc_floor=0.5": -520.05,
+   "soc_cap=0.6": -56.99,
+   "soc_cap=0.3": -98.29,
+   "w_absorb=3.0": -32.68,
+   "res_add=60.0": -346.54,
+   "res_add=150.0": -3491.62,
+   "combo_surplus": -75.28,
+   "combo_shortage": -2747.17,
+   "combo_typhoon": -1793.72
+  }
+ },
+ "information_share_of_oracle": -0.167
+}

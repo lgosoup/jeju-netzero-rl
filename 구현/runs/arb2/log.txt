@@ -1,0 +1,19 @@
+state 0 val 340.01 it 19
+state 1 val 344.03 it 21
+llm 0 val 360.61 it 6
+llm 1 val 360.6 it 20
+raw 0 val 356.94 it 13
+raw 1 val 343.62 it 16
+placebo 0 val 334.21 it 5
+placebo 1 val 348.24 it 23
+persistence            val   329.02  test   495.84
+hand_wind_demand       val   324.00  test   557.50
+b2p_all                val   310.55  test   524.09
+state_s0               val   340.01  test   536.51
+state_s1               val   344.03  test   535.15
+llm_s0                 val   360.61  test   621.19
+llm_s1                 val   360.60  test   576.66
+raw_s0                 val   356.94  test   592.99
+raw_s1                 val   343.62  test   557.57
+placebo_s0             val   334.21  test   545.75
+placebo_s1             val   348.24  test   591.87

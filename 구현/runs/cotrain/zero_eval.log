@@ -1,0 +1,4 @@
+구현\arch\arbitrate.py:48: RuntimeWarning: Mean of empty slice
+  dis = np.nanmean(np.abs(s1[:, :24] - s0[:, :24]), axis=1) / SCALE[ch]
+zero val 342.64 test 574.8
+old val 358.06 test 595.58

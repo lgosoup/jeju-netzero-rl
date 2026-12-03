@@ -1,0 +1,16 @@
+{
+ "holiday|llm_s": null,
+ "holiday|num_s": null,
+ "rain|llm_s": null,
+ "rain|num_s": {
+  "combo": {
+   "beta_pv": 0.8,
+   "res_add": 0
+  },
+  "gate": "s2"
+ },
+ "snowcold|llm_s": null,
+ "snowcold|num_s": null,
+ "wind|llm_s": null,
+ "wind|num_s": null
+}

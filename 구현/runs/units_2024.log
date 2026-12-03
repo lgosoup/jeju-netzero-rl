@@ -1,0 +1,5 @@
+no_fc+MPC    {'score': np.float64(473.7), 'curtail_MWh': 23467, 'co2_t': 1061324, 'thermal_MWh': 712378, 'import_MWh': 1724508, 'reserve_short_MWh': 14022.2, 'unserved_MWh': 0.0}
+no_fc+RL1    {'score': np.float64(495.8), 'curtail_MWh': 23337, 'co2_t': 1059004, 'thermal_MWh': 762752, 'import_MWh': 1674285, 'reserve_short_MWh': 11252.1, 'unserved_MWh': 0.0}
+hand_fc+RL1  {'score': np.float64(557.5), 'curtail_MWh': 23389, 'co2_t': 1061130, 'thermal_MWh': 713989, 'import_MWh': 1722791, 'reserve_short_MWh': 10153.7, 'unserved_MWh': 0.0}
+track2+MPC   {'score': np.float64(574.8), 'curtail_MWh': 23428, 'co2_t': 1060733, 'thermal_MWh': 708325, 'import_MWh': 1727037, 'reserve_short_MWh': 10396.4, 'unserved_MWh': 0.0}
+track2+RL1   {'score': np.float64(595.6), 'curtail_MWh': 22737, 'co2_t': 1058244, 'thermal_MWh': 754693, 'import_MWh': 1680020, 'reserve_short_MWh': 8591.7, 'unserved_MWh': 0.0}

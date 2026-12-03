@@ -1,0 +1,2498 @@
+[
+{
+"id": "0d0a54a0",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 2705,
+"dur": 23,
+"mw": 500.0,
+"lead": 0,
+"t_text": 2705,
+"when": "2022-04-23 17:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 방금 전부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 변환설비 냉각계통 이상)"
+}
+},
+{
+"id": "13ab3733",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 1257,
+"dur": 20,
+"mw": 500.0,
+"lead": 6,
+"t_text": 1251,
+"when": "2022-02-22 09:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 오늘 저녁 무렵부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 해저 케이블 손상 의심)"
+}
+},
+{
+"id": "1ede8e0c",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 5258,
+"dur": 11,
+"mw": 500.0,
+"lead": 24,
+"t_text": 5234,
+"when": "2022-08-08 02:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 내일부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 해저 케이블 손상 의심)"
+}
+},
+{
+"id": "fbfabc57",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 6547,
+"dur": 22,
+"mw": 500.0,
+"lead": 0,
+"t_text": 6547,
+"when": "2022-09-30 19:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "모호",
+"content": "해남 변환소 화재 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "928702d6",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 752,
+"dur": 24,
+"mw": 500.0,
+"lead": 6,
+"t_text": 746,
+"when": "2022-02-01 08:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "변환설비 냉각계통 이상 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "0e74dcee",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 6867,
+"dur": 21,
+"mw": 500.0,
+"lead": 24,
+"t_text": 6843,
+"when": "2022-10-14 03:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "모호",
+"content": "해저 케이블 손상 의심 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "78929300",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 978,
+"dur": 14,
+"mw": 500.0,
+"lead": 0,
+"t_text": 978,
+"when": "2022-02-10 18:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "단서만",
+"content": "육지 계통 대규모 고장 여파 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "ccc92538",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 6420,
+"dur": 23,
+"mw": 500.0,
+"lead": 6,
+"t_text": 6414,
+"when": "2022-09-25 12:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "변환설비 냉각계통 이상 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "19f9def9",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 8227,
+"dur": 13,
+"mw": 500.0,
+"lead": 24,
+"t_text": 8203,
+"when": "2022-12-09 19:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "단서만",
+"content": "육지 계통 대규모 고장 여파 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "c52e5a24",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 3915,
+"dur": 18,
+"mw": 500.0,
+"lead": 0,
+"t_text": 3915,
+"when": "2022-06-13 03:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 방금 전부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 육지 계통 대규모 고장 여파)"
+}
+},
+{
+"id": "a660c2de",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 5158,
+"dur": 15,
+"mw": 500.0,
+"lead": 6,
+"t_text": 5152,
+"when": "2022-08-03 22:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 오늘 저녁 무렵부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 해남 변환소 화재)"
+}
+},
+{
+"id": "8711d8e2",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 3026,
+"dur": 7,
+"mw": 500.0,
+"lead": 24,
+"t_text": 3002,
+"when": "2022-05-07 02:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 내일부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 해남 변환소 화재)"
+}
+},
+{
+"id": "71507e5c",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 2187,
+"dur": 21,
+"mw": 500.0,
+"lead": 0,
+"t_text": 2187,
+"when": "2022-04-02 03:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "모호",
+"content": "보호계전기 오작동 연쇄 정지 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "cc6a721d",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 4043,
+"dur": 18,
+"mw": 500.0,
+"lead": 6,
+"t_text": 4037,
+"when": "2022-06-18 11:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "모호",
+"content": "변환설비 냉각계통 이상 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "1bede6df",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 3606,
+"dur": 24,
+"mw": 500.0,
+"lead": 24,
+"t_text": 3582,
+"when": "2022-05-31 06:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "모호",
+"content": "육지 계통 대규모 고장 여파 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "564ebff3",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 3427,
+"dur": 10,
+"mw": 500.0,
+"lead": 0,
+"t_text": 3427,
+"when": "2022-05-23 19:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "보호계전기 오작동 연쇄 정지 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "e562050a",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 4952,
+"dur": 24,
+"mw": 500.0,
+"lead": 6,
+"t_text": 4946,
+"when": "2022-07-26 08:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "단서만",
+"content": "해남 변환소 화재 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "fa54cfed",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 1934,
+"dur": 13,
+"mw": 500.0,
+"lead": 24,
+"t_text": 1910,
+"when": "2022-03-22 14:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "단서만",
+"content": "보호계전기 오작동 연쇄 정지 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "88cc8635",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 1628,
+"dur": 15,
+"mw": 500.0,
+"lead": 0,
+"t_text": 1628,
+"when": "2022-03-09 20:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 방금 전부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 변환설비 냉각계통 이상)"
+}
+},
+{
+"id": "10d2b776",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 893,
+"dur": 19,
+"mw": 500.0,
+"lead": 6,
+"t_text": 887,
+"when": "2022-02-07 05:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 오늘 저녁 무렵부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 변환설비 냉각계통 이상)"
+}
+},
+{
+"id": "b256d346",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 2018,
+"dur": 14,
+"mw": 500.0,
+"lead": 24,
+"t_text": 1994,
+"when": "2022-03-26 02:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 내일부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 해남 변환소 화재)"
+}
+},
+{
+"id": "6dace454",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 2238,
+"dur": 15,
+"mw": 500.0,
+"lead": 0,
+"t_text": 2238,
+"when": "2022-04-04 06:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "변환설비 냉각계통 이상 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "b992f211",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 2440,
+"dur": 7,
+"mw": 500.0,
+"lead": 6,
+"t_text": 2434,
+"when": "2022-04-12 16:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "육지 계통 대규모 고장 여파 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "14830520",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 2730,
+"dur": 10,
+"mw": 500.0,
+"lead": 24,
+"t_text": 2706,
+"when": "2022-04-24 18:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "모호",
+"content": "해남 변환소 화재 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "28d49358",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 365,
+"dur": 9,
+"mw": 500.0,
+"lead": 0,
+"t_text": 365,
+"when": "2022-01-16 05:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "해저 케이블 손상 의심 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "4cb5135b",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 8256,
+"dur": 17,
+"mw": 500.0,
+"lead": 6,
+"t_text": 8250,
+"when": "2022-12-11 00:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "단서만",
+"content": "해저 케이블 손상 의심 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "b364b3d0",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 6193,
+"dur": 14,
+"mw": 500.0,
+"lead": 24,
+"t_text": 6169,
+"when": "2022-09-16 01:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "단서만",
+"content": "육지 계통 대규모 고장 여파 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "13ed5ee7",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 468,
+"dur": 6,
+"mw": 500.0,
+"lead": 0,
+"t_text": 468,
+"when": "2022-01-20 12:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 방금 전부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 해남 변환소 화재)"
+}
+},
+{
+"id": "9686f7e6",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 3647,
+"dur": 24,
+"mw": 500.0,
+"lead": 6,
+"t_text": 3641,
+"when": "2022-06-01 23:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 오늘 저녁 무렵부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 변환설비 냉각계통 이상)"
+}
+},
+{
+"id": "c68ba05c",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 7775,
+"dur": 23,
+"mw": 500.0,
+"lead": 24,
+"t_text": 7751,
+"when": "2022-11-20 23:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 내일부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 해저 케이블 손상 의심)"
+}
+},
+{
+"id": "73f84e42",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 1143,
+"dur": 18,
+"mw": 500.0,
+"lead": 0,
+"t_text": 1143,
+"when": "2022-02-17 15:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "해남 변환소 화재 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "42841f18",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 2853,
+"dur": 7,
+"mw": 500.0,
+"lead": 6,
+"t_text": 2847,
+"when": "2022-04-29 21:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "해저 케이블 손상 의심 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "64f52e26",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 7460,
+"dur": 23,
+"mw": 500.0,
+"lead": 24,
+"t_text": 7436,
+"when": "2022-11-07 20:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "모호",
+"content": "해남 변환소 화재 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "c91cc1d7",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 867,
+"dur": 18,
+"mw": 500.0,
+"lead": 0,
+"t_text": 867,
+"when": "2022-02-06 03:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "보호계전기 오작동 연쇄 정지 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "b2ee1117",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 2036,
+"dur": 11,
+"mw": 500.0,
+"lead": 6,
+"t_text": 2030,
+"when": "2022-03-26 20:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "보호계전기 오작동 연쇄 정지 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "ceab5074",
+"kind": "imp_loss",
+"truth": "imp_loss",
+"t_on": 661,
+"dur": 15,
+"mw": 500.0,
+"lead": 24,
+"t_text": 637,
+"when": "2022-01-28 13:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "단서만",
+"content": "육지 계통 대규모 고장 여파 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "d8da4e78",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 6944,
+"dur": 46,
+"mw": 100.0,
+"lead": 0,
+"t_text": 6944,
+"when": "2022-10-17 08:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 방금 전부터 제주→육지 역송이 중단됨(원인: 육지 변전소 정비)"
+}
+},
+{
+"id": "69e51cc5",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 6992,
+"dur": 41,
+"mw": 100.0,
+"lead": 6,
+"t_text": 6986,
+"when": "2022-10-19 08:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 오늘 저녁 무렵부터 제주→육지 역송이 중단됨(원인: 육지 변전소 정비)"
+}
+},
+{
+"id": "ef8f0ef6",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 2072,
+"dur": 65,
+"mw": 100.0,
+"lead": 24,
+"t_text": 2048,
+"when": "2022-03-28 08:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 내일부터 제주→육지 역송이 중단됨(원인: 연계선 제어설비 교체 작업)"
+}
+},
+{
+"id": "65bb07f7",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 6632,
+"dur": 35,
+"mw": 100.0,
+"lead": 0,
+"t_text": 6632,
+"when": "2022-10-04 08:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "모호",
+"content": "육지 변전소 정비로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "b44ab4e9",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 2408,
+"dur": 47,
+"mw": 100.0,
+"lead": 6,
+"t_text": 2402,
+"when": "2022-04-11 08:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "모호",
+"content": "육지 측 송전선로 공사로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "9e5afbfb",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 6848,
+"dur": 50,
+"mw": 100.0,
+"lead": 24,
+"t_text": 6824,
+"when": "2022-10-13 08:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "육지 측 송전선로 공사로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "a5166017",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 3296,
+"dur": 67,
+"mw": 100.0,
+"lead": 0,
+"t_text": 3296,
+"when": "2022-05-18 08:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "육지 측 송전선로 공사 관련 짧은 소식만 있음"
+}
+},
+{
+"id": "252b0acc",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 2264,
+"dur": 29,
+"mw": 100.0,
+"lead": 6,
+"t_text": 2258,
+"when": "2022-04-05 08:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "육지 측 송전선로 공사 관련 짧은 소식만 있음"
+}
+},
+{
+"id": "c0e4d5ac",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 2360,
+"dur": 29,
+"mw": 100.0,
+"lead": 24,
+"t_text": 2336,
+"when": "2022-04-09 08:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "단서만",
+"content": "육지 변전소 정비 관련 짧은 소식만 있음"
+}
+},
+{
+"id": "d51908a2",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 2792,
+"dur": 56,
+"mw": 100.0,
+"lead": 0,
+"t_text": 2792,
+"when": "2022-04-27 08:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 방금 전부터 제주→육지 역송이 중단됨(원인: 육지 변전소 정비)"
+}
+},
+{
+"id": "ba5224dc",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 6584,
+"dur": 27,
+"mw": 100.0,
+"lead": 6,
+"t_text": 6578,
+"when": "2022-10-02 08:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 오늘 저녁 무렵부터 제주→육지 역송이 중단됨(원인: 연계선 제어설비 교체 작업)"
+}
+},
+{
+"id": "43e50dec",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 2912,
+"dur": 41,
+"mw": 100.0,
+"lead": 24,
+"t_text": 2888,
+"when": "2022-05-02 08:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 내일부터 제주→육지 역송이 중단됨(원인: 육지 측 송전선로 공사)"
+}
+},
+{
+"id": "dd01335f",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 3464,
+"dur": 31,
+"mw": 100.0,
+"lead": 0,
+"t_text": 3464,
+"when": "2022-05-25 08:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "연계선 제어설비 교체 작업로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "6511d21e",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 7112,
+"dur": 72,
+"mw": 100.0,
+"lead": 6,
+"t_text": 7106,
+"when": "2022-10-24 08:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "모호",
+"content": "육지 변전소 정비로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "52c15093",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 6824,
+"dur": 52,
+"mw": 100.0,
+"lead": 24,
+"t_text": 6800,
+"when": "2022-10-12 08:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "모호",
+"content": "육지 측 송전선로 공사로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "f13e1216",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 1568,
+"dur": 42,
+"mw": 100.0,
+"lead": 0,
+"t_text": 1568,
+"when": "2022-03-07 08:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "단서만",
+"content": "육지 변전소 정비 관련 짧은 소식만 있음"
+}
+},
+{
+"id": "9823f5e2",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 3008,
+"dur": 53,
+"mw": 100.0,
+"lead": 6,
+"t_text": 3002,
+"when": "2022-05-06 08:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "단서만",
+"content": "연계선 제어설비 교체 작업 관련 짧은 소식만 있음"
+}
+},
+{
+"id": "a6e813d6",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 6752,
+"dur": 43,
+"mw": 100.0,
+"lead": 24,
+"t_text": 6728,
+"when": "2022-10-09 08:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "단서만",
+"content": "육지 변전소 정비 관련 짧은 소식만 있음"
+}
+},
+{
+"id": "818eb9c5",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 6872,
+"dur": 44,
+"mw": 100.0,
+"lead": 0,
+"t_text": 6872,
+"when": "2022-10-14 08:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 방금 전부터 제주→육지 역송이 중단됨(원인: 육지 변전소 정비)"
+}
+},
+{
+"id": "8998f90f",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 2048,
+"dur": 68,
+"mw": 100.0,
+"lead": 6,
+"t_text": 2042,
+"when": "2022-03-27 08:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 오늘 저녁 무렵부터 제주→육지 역송이 중단됨(원인: 육지 변전소 정비)"
+}
+},
+{
+"id": "43e26de3",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 2288,
+"dur": 59,
+"mw": 100.0,
+"lead": 24,
+"t_text": 2264,
+"when": "2022-04-06 08:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 내일부터 제주→육지 역송이 중단됨(원인: 육지 측 송전선로 공사)"
+}
+},
+{
+"id": "5457f77b",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 1592,
+"dur": 45,
+"mw": 100.0,
+"lead": 0,
+"t_text": 1592,
+"when": "2022-03-08 08:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "모호",
+"content": "육지 측 송전선로 공사로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "7bf5c09c",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 3344,
+"dur": 25,
+"mw": 100.0,
+"lead": 6,
+"t_text": 3338,
+"when": "2022-05-20 08:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "모호",
+"content": "육지 변전소 정비로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "b3520233",
+"kind": "exp_loss",
+"truth": "exp_loss",
+"t_on": 3224,
+"dur": 28,
+"mw": 100.0,
+"lead": 24,
+"t_text": 3200,
+"when": "2022-05-15 08:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "육지 측 송전선로 공사로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "31fe47db",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 4234,
+"dur": 8,
+"mw": 80.0,
+"lead": 24,
+"t_text": 4210,
+"when": "2022-06-26 10:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "내일 제주에서 대형 K-팝 야외 공연(방문객 약 10만 명, 임시 전력설비 설치) 개최"
+}
+},
+{
+"id": "c1136534",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 6874,
+"dur": 12,
+"mw": 80.0,
+"lead": 48,
+"t_text": 6826,
+"when": "2022-10-14 10:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "모레 제주에서 대형 K-팝 야외 공연(방문객 약 10만 명, 임시 전력설비 설치) 개최"
+}
+},
+{
+"id": "89f4cdda",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 7762,
+"dur": 8,
+"mw": 30.0,
+"lead": 72,
+"t_text": 7690,
+"when": "2022-11-20 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "사흘 뒤 제주에서 세계 청소년 캠프(방문객 약 3만 명, 주변 숙박 만실 예상) 개최"
+}
+},
+{
+"id": "f4b4cf72",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 6898,
+"dur": 36,
+"mw": 50.0,
+"lead": 24,
+"t_text": 6874,
+"when": "2022-10-15 10:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "모호",
+"content": "내일 무렵 대규모 크루즈 선단 동시 입항 행사 소식, 규모는 대략적"
+}
+},
+{
+"id": "418b03a6",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 2146,
+"dur": 36,
+"mw": 50.0,
+"lead": 48,
+"t_text": 2098,
+"when": "2022-03-31 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "모레 무렵 대규모 대형 K-팝 야외 공연 소식, 규모는 대략적"
+}
+},
+{
+"id": "9a3a13e2",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 6034,
+"dur": 8,
+"mw": 80.0,
+"lead": 72,
+"t_text": 5962,
+"when": "2022-09-09 10:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "모호",
+"content": "사흘 뒤 무렵 대규모 크루즈 선단 동시 입항 행사 소식, 규모는 대략적"
+}
+},
+{
+"id": "0a38215c",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 4090,
+"dur": 8,
+"mw": 50.0,
+"lead": 24,
+"t_text": 4066,
+"when": "2022-06-20 10:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "단서만",
+"content": "국제 해양 엑스포 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "207f4b2b",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 946,
+"dur": 8,
+"mw": 80.0,
+"lead": 48,
+"t_text": 898,
+"when": "2022-02-09 10:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "단서만",
+"content": "국제 해양 엑스포 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "220cf240",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 922,
+"dur": 8,
+"mw": 30.0,
+"lead": 72,
+"t_text": 850,
+"when": "2022-02-08 10:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "대형 K-팝 야외 공연 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "3be4e7d2",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 7570,
+"dur": 36,
+"mw": 80.0,
+"lead": 24,
+"t_text": 7546,
+"when": "2022-11-12 10:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "내일 제주에서 국제 e스포츠 대회(방문객 약 10만 명, 임시 전력설비 설치) 개최"
+}
+},
+{
+"id": "3d0a4c7e",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 6178,
+"dur": 8,
+"mw": 80.0,
+"lead": 48,
+"t_text": 6130,
+"when": "2022-09-15 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "모레 제주에서 크루즈 선단 동시 입항 행사(방문객 약 10만 명, 주변 숙박 만실 예상) 개최"
+}
+},
+{
+"id": "0fe89e3c",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 7402,
+"dur": 8,
+"mw": 30.0,
+"lead": 72,
+"t_text": 7330,
+"when": "2022-11-05 10:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "사흘 뒤 제주에서 세계 청소년 캠프(방문객 약 3만 명, 야간 조명 행사 포함) 개최"
+}
+},
+{
+"id": "ccb9c481",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 874,
+"dur": 36,
+"mw": 50.0,
+"lead": 24,
+"t_text": 850,
+"when": "2022-02-06 10:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "모호",
+"content": "내일 무렵 대규모 국제 e스포츠 대회 소식, 규모는 대략적"
+}
+},
+{
+"id": "a600f71b",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 5506,
+"dur": 8,
+"mw": 80.0,
+"lead": 48,
+"t_text": 5458,
+"when": "2022-08-18 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "모레 무렵 대규모 크루즈 선단 동시 입항 행사 소식, 규모는 대략적"
+}
+},
+{
+"id": "1cb92e6f",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 4114,
+"dur": 8,
+"mw": 30.0,
+"lead": 72,
+"t_text": 4042,
+"when": "2022-06-21 10:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "모호",
+"content": "사흘 뒤 무렵 대규모 국제 해양 엑스포 소식, 규모는 대략적"
+}
+},
+{
+"id": "5c5245e3",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 5986,
+"dur": 8,
+"mw": 80.0,
+"lead": 24,
+"t_text": 5962,
+"when": "2022-09-07 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "단서만",
+"content": "국제 해양 엑스포 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "3b466272",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 3250,
+"dur": 8,
+"mw": 50.0,
+"lead": 48,
+"t_text": 3202,
+"when": "2022-05-16 10:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "대형 K-팝 야외 공연 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "fc108ffc",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 5986,
+"dur": 8,
+"mw": 80.0,
+"lead": 72,
+"t_text": 5914,
+"when": "2022-09-07 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "단서만",
+"content": "세계 청소년 캠프 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "364c3cf7",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 3586,
+"dur": 36,
+"mw": 80.0,
+"lead": 24,
+"t_text": 3562,
+"when": "2022-05-30 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "내일 제주에서 대형 K-팝 야외 공연(방문객 약 10만 명, 임시 전력설비 설치) 개최"
+}
+},
+{
+"id": "9ca9899e",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 2578,
+"dur": 12,
+"mw": 30.0,
+"lead": 48,
+"t_text": 2530,
+"when": "2022-04-18 10:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "모레 제주에서 대형 K-팝 야외 공연(방문객 약 3만 명, 야간 조명 행사 포함) 개최"
+}
+},
+{
+"id": "1a1f2e22",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 7186,
+"dur": 8,
+"mw": 30.0,
+"lead": 72,
+"t_text": 7114,
+"when": "2022-10-27 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "사흘 뒤 제주에서 세계 청소년 캠프(방문객 약 3만 명, 주변 숙박 만실 예상) 개최"
+}
+},
+{
+"id": "e4512a33",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 4258,
+"dur": 36,
+"mw": 80.0,
+"lead": 24,
+"t_text": 4234,
+"when": "2022-06-27 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "내일 무렵 대규모 세계 청소년 캠프 소식, 규모는 대략적"
+}
+},
+{
+"id": "5eb2164e",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 7498,
+"dur": 8,
+"mw": 30.0,
+"lead": 48,
+"t_text": 7450,
+"when": "2022-11-09 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "모레 무렵 대규모 대형 K-팝 야외 공연 소식, 규모는 대략적"
+}
+},
+{
+"id": "7149c070",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 7618,
+"dur": 8,
+"mw": 50.0,
+"lead": 72,
+"t_text": 7546,
+"when": "2022-11-14 10:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "모호",
+"content": "사흘 뒤 무렵 대규모 국제 해양 엑스포 소식, 규모는 대략적"
+}
+},
+{
+"id": "3c85a315",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 7258,
+"dur": 12,
+"mw": 30.0,
+"lead": 24,
+"t_text": 7234,
+"when": "2022-10-30 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "단서만",
+"content": "크루즈 선단 동시 입항 행사 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "c300b6be",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 2986,
+"dur": 8,
+"mw": 50.0,
+"lead": 48,
+"t_text": 2938,
+"when": "2022-05-05 10:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "단서만",
+"content": "국제 해양 엑스포 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "92d3d5bf",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 6634,
+"dur": 8,
+"mw": 80.0,
+"lead": 72,
+"t_text": 6562,
+"when": "2022-10-04 10:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "단서만",
+"content": "국제 해양 엑스포 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "8ad3a44a",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 3490,
+"dur": 8,
+"mw": 50.0,
+"lead": 24,
+"t_text": 3466,
+"when": "2022-05-26 10:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "내일 제주에서 국제 e스포츠 대회(방문객 약 6만 명, 임시 전력설비 설치) 개최"
+}
+},
+{
+"id": "60714a3b",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 1042,
+"dur": 36,
+"mw": 80.0,
+"lead": 48,
+"t_text": 994,
+"when": "2022-02-13 10:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "모레 제주에서 국제 해양 엑스포(방문객 약 10만 명, 야간 조명 행사 포함) 개최"
+}
+},
+{
+"id": "421439d5",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 6058,
+"dur": 8,
+"mw": 30.0,
+"lead": 72,
+"t_text": 5986,
+"when": "2022-09-10 10:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "사흘 뒤 제주에서 대형 K-팝 야외 공연(방문객 약 3만 명, 야간 조명 행사 포함) 개최"
+}
+},
+{
+"id": "a58cbb7c",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 3538,
+"dur": 8,
+"mw": 80.0,
+"lead": 24,
+"t_text": 3514,
+"when": "2022-05-28 10:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "모호",
+"content": "내일 무렵 대규모 국제 해양 엑스포 소식, 규모는 대략적"
+}
+},
+{
+"id": "246b0013",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 1378,
+"dur": 36,
+"mw": 50.0,
+"lead": 48,
+"t_text": 1330,
+"when": "2022-02-27 10:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "모호",
+"content": "모레 무렵 대규모 국제 e스포츠 대회 소식, 규모는 대략적"
+}
+},
+{
+"id": "c8dbe043",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 1954,
+"dur": 12,
+"mw": 80.0,
+"lead": 72,
+"t_text": 1882,
+"when": "2022-03-23 10:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "모호",
+"content": "사흘 뒤 무렵 대규모 국제 해양 엑스포 소식, 규모는 대략적"
+}
+},
+{
+"id": "b2536635",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 1282,
+"dur": 12,
+"mw": 30.0,
+"lead": 24,
+"t_text": 1258,
+"when": "2022-02-23 10:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "세계 청소년 캠프 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "eedbeff5",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 4186,
+"dur": 8,
+"mw": 80.0,
+"lead": 48,
+"t_text": 4138,
+"when": "2022-06-24 10:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "단서만",
+"content": "대형 K-팝 야외 공연 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "75317608",
+"kind": "demand_up",
+"truth": "demand_up",
+"t_on": 6634,
+"dur": 12,
+"mw": 30.0,
+"lead": 72,
+"t_text": 6562,
+"when": "2022-10-04 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "단서만",
+"content": "세계 청소년 캠프 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "22f26648",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 7926,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 7926,
+"when": "2022-11-27 06:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 방금 전부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 변환설비 냉각계통 이상)"
+}
+},
+{
+"id": "3ff08f78",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 7020,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 7014,
+"when": "2022-10-20 12:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 오늘 저녁 무렵부터 제주→육지 역송이 중단됨(원인: 육지 변전소 정비)"
+}
+},
+{
+"id": "9f5d5e58",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 2383,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 2311,
+"when": "2022-04-10 07:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "사흘 뒤 제주에서 대형 K-팝 야외 공연(방문객 약 3만 명, 주변 숙박 만실 예상) 개최"
+}
+},
+{
+"id": "a90304b7",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 7364,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 7364,
+"when": "2022-11-03 20:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "변환설비 냉각계통 이상 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "a0aff117",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 3754,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 3748,
+"when": "2022-06-06 10:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "모호",
+"content": "연계선 제어설비 교체 작업로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "409ced9b",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 949,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 877,
+"when": "2022-02-09 13:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "모호",
+"content": "사흘 뒤 무렵 대규모 국제 e스포츠 대회 소식, 규모는 대략적"
+}
+},
+{
+"id": "70783f48",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 6198,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 6198,
+"when": "2022-09-16 06:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "단서만",
+"content": "해남 변환소 화재 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "4926c91b",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 4841,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 4835,
+"when": "2022-07-21 17:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "육지 변전소 정비 관련 짧은 소식만 있음"
+}
+},
+{
+"id": "e6fc9328",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 996,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 924,
+"when": "2022-02-11 12:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "단서만",
+"content": "크루즈 선단 동시 입항 행사 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "3e804409",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 8229,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 8229,
+"when": "2022-12-09 21:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 방금 전부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 변환설비 냉각계통 이상)"
+}
+},
+{
+"id": "9c1d029b",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 1992,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 1986,
+"when": "2022-03-25 00:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 오늘 저녁 무렵부터 제주→육지 역송이 중단됨(원인: 육지 측 송전선로 공사)"
+}
+},
+{
+"id": "ccfbc944",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 7863,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 7791,
+"when": "2022-11-24 15:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "사흘 뒤 제주에서 세계 청소년 캠프(방문객 약 3만 명, 주변 숙박 만실 예상) 개최"
+}
+},
+{
+"id": "a5a79667",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 7758,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 7758,
+"when": "2022-11-20 06:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "해남 변환소 화재 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "97c34092",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 1659,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 1653,
+"when": "2022-03-11 03:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "모호",
+"content": "연계선 제어설비 교체 작업로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "fe9b293f",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 4913,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 4841,
+"when": "2022-07-24 17:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "모호",
+"content": "사흘 뒤 무렵 대규모 국제 해양 엑스포 소식, 규모는 대략적"
+}
+},
+{
+"id": "43669840",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 3512,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 3512,
+"when": "2022-05-27 08:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "변환설비 냉각계통 이상 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "51f81aab",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 8133,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 8127,
+"when": "2022-12-05 21:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "단서만",
+"content": "육지 변전소 정비 관련 짧은 소식만 있음"
+}
+},
+{
+"id": "2650de16",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 3515,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 3443,
+"when": "2022-05-27 11:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "단서만",
+"content": "크루즈 선단 동시 입항 행사 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "d174092f",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 1370,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 1370,
+"when": "2022-02-27 02:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 방금 전부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 해저 케이블 손상 의심)"
+}
+},
+{
+"id": "42b319f4",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 2451,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 2445,
+"when": "2022-04-13 03:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 오늘 저녁 무렵부터 제주→육지 역송이 중단됨(원인: 연계선 제어설비 교체 작업)"
+}
+},
+{
+"id": "d2d9c5ae",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 1264,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 1192,
+"when": "2022-02-22 16:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "사흘 뒤 제주에서 국제 e스포츠 대회(방문객 약 6만 명, 임시 전력설비 설치) 개최"
+}
+},
+{
+"id": "8ff05961",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 4354,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 4354,
+"when": "2022-07-01 10:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "모호",
+"content": "해남 변환소 화재 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "0d4260df",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 970,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 964,
+"when": "2022-02-10 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "연계선 제어설비 교체 작업로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "01983c25",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 371,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 299,
+"when": "2022-01-16 11:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "사흘 뒤 무렵 대규모 대형 K-팝 야외 공연 소식, 규모는 대략적"
+}
+},
+{
+"id": "c54e1c57",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 6129,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 6129,
+"when": "2022-09-13 09:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "단서만",
+"content": "해남 변환소 화재 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "32ce6d7d",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 213,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 207,
+"when": "2022-01-09 21:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "단서만",
+"content": "연계선 제어설비 교체 작업 관련 짧은 소식만 있음"
+}
+},
+{
+"id": "7653bd9e",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 1891,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 1819,
+"when": "2022-03-20 19:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "단서만",
+"content": "세계 청소년 캠프 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "50fc8d0d",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 7786,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 7786,
+"when": "2022-11-21 10:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "제주-육지 연계선(HVDC) 전 회선이 방금 전부터 상당 시간 동시에 멈출 예정/위험이 높음(원인: 보호계전기 오작동 연쇄 정지)"
+}
+},
+{
+"id": "7dd3ce59",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 858,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 852,
+"when": "2022-02-05 18:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "육지 쪽 계통 작업으로 오늘 저녁 무렵부터 제주→육지 역송이 중단됨(원인: 연계선 제어설비 교체 작업)"
+}
+},
+{
+"id": "3b8d98b5",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 6479,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 6407,
+"when": "2022-09-27 23:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "사흘 뒤 제주에서 크루즈 선단 동시 입항 행사(방문객 약 6만 명, 임시 전력설비 설치) 개최"
+}
+},
+{
+"id": "f49847f9",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 3415,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 3415,
+"when": "2022-05-23 07:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "모호",
+"content": "해남 변환소 화재 때문에 육지와 연결된 송전 설비에 문제가 생겼거나 생길 수 있다는 소식, 범위·시점은 불명확"
+}
+},
+{
+"id": "9f3de23d",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 2866,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 2860,
+"when": "2022-04-30 10:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "연계선 제어설비 교체 작업로 연계선 운전 방식이 바뀔 수 있다는 소식, 영향 불명확"
+}
+},
+{
+"id": "b7efffff",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 4658,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 4586,
+"when": "2022-07-14 02:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "모호",
+"content": "사흘 뒤 무렵 대규모 세계 청소년 캠프 소식, 규모는 대략적"
+}
+},
+{
+"id": "c87e26a4",
+"kind": "false_imp",
+"truth": "none",
+"t_on": 4631,
+"dur": 12,
+"mw": 0.0,
+"lead": 0,
+"t_text": 4631,
+"when": "2022-07-12 23:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "단서만",
+"content": "해남 변환소 화재 관련 짧은 소식만 있음(송전·전력 언급은 직접적이지 않거나 거의 없음)"
+}
+},
+{
+"id": "d98db09b",
+"kind": "false_exp",
+"truth": "none",
+"t_on": 235,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 229,
+"when": "2022-01-10 19:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "단서만",
+"content": "육지 측 송전선로 공사 관련 짧은 소식만 있음"
+}
+},
+{
+"id": "a6dfed4a",
+"kind": "false_dem",
+"truth": "none",
+"t_on": 838,
+"dur": 12,
+"mw": 0.0,
+"lead": 72,
+"t_text": 766,
+"when": "2022-02-04 22:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "단서만",
+"content": "대형 K-팝 야외 공연 관련 홍보성 짧은 소식"
+}
+},
+{
+"id": "06bcbf56",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 7911,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 7905,
+"when": "2022-11-26 15:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "도서관 리모델링 소식(전력과 무관)"
+}
+},
+{
+"id": "662daa48",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 3272,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 3266,
+"when": "2022-05-17 08:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "시내버스 노선 개편 설명회 소식(전력과 무관)"
+}
+},
+{
+"id": "3ff06af4",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 301,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 295,
+"when": "2022-01-13 13:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "도서관 리모델링 소식(전력과 무관)"
+}
+},
+{
+"id": "34e9feae",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 5221,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 5215,
+"when": "2022-08-06 13:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "오름 탐방로 정비 소식(전력과 무관)"
+}
+},
+{
+"id": "f9f7b2b7",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 5249,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 5243,
+"when": "2022-08-07 17:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "해녀 문화 다큐 상영 소식(전력과 무관)"
+}
+},
+{
+"id": "ac6cfaa2",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 5392,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 5386,
+"when": "2022-08-13 16:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "도서관 리모델링 소식(전력과 무관)"
+}
+},
+{
+"id": "3f8b2b09",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 7215,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 7209,
+"when": "2022-10-28 15:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "도서관 리모델링 소식(전력과 무관)"
+}
+},
+{
+"id": "994821ba",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 3399,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 3393,
+"when": "2022-05-22 15:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "도서관 리모델링 소식(전력과 무관)"
+}
+},
+{
+"id": "98d9cf3a",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 3493,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 3487,
+"when": "2022-05-26 13:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "지역 화가 전시회 소식(전력과 무관)"
+}
+},
+{
+"id": "a63a50cb",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 6662,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 6656,
+"when": "2022-10-05 14:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "오름 탐방로 정비 소식(전력과 무관)"
+}
+},
+{
+"id": "a09a3374",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 6389,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 6383,
+"when": "2022-09-24 05:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "감귤 수확 체험 행사 소식(전력과 무관)"
+}
+},
+{
+"id": "17395d79",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 4222,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 4216,
+"when": "2022-06-25 22:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "시내버스 노선 개편 설명회 소식(전력과 무관)"
+}
+},
+{
+"id": "167a9a8e",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 4077,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 4071,
+"when": "2022-06-19 21:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "오름 탐방로 정비 소식(전력과 무관)"
+}
+},
+{
+"id": "ed6d4953",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 319,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 313,
+"when": "2022-01-14 07:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "감귤 수확 체험 행사 소식(전력과 무관)"
+}
+},
+{
+"id": "3f9bd9f5",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 2149,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 2143,
+"when": "2022-03-31 13:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "감귤 수확 체험 행사 소식(전력과 무관)"
+}
+},
+{
+"id": "e00655c3",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 7088,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 7082,
+"when": "2022-10-23 08:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "오름 탐방로 정비 소식(전력과 무관)"
+}
+},
+{
+"id": "4b257193",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 4022,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 4016,
+"when": "2022-06-17 14:00:00",
+"card": {
+"style": "SNS 게시글",
+"specificity": "정확",
+"content": "오름 탐방로 정비 소식(전력과 무관)"
+}
+},
+{
+"id": "c9090f49",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 4810,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 4804,
+"when": "2022-07-20 10:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "감귤 수확 체험 행사 소식(전력과 무관)"
+}
+},
+{
+"id": "ea716795",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 8203,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 8197,
+"when": "2022-12-08 19:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "감귤 수확 체험 행사 소식(전력과 무관)"
+}
+},
+{
+"id": "e983962f",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 3724,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 3718,
+"when": "2022-06-05 04:00:00",
+"card": {
+"style": "기관 공지문",
+"specificity": "정확",
+"content": "오름 탐방로 정비 소식(전력과 무관)"
+}
+},
+{
+"id": "10eda547",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 4670,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 4664,
+"when": "2022-07-14 14:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "감귤 수확 체험 행사 소식(전력과 무관)"
+}
+},
+{
+"id": "f1233fe7",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 2641,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 2635,
+"when": "2022-04-21 01:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "해녀 문화 다큐 상영 소식(전력과 무관)"
+}
+},
+{
+"id": "0a1aee21",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 383,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 377,
+"when": "2022-01-16 23:00:00",
+"card": {
+"style": "지역 신문 기사",
+"specificity": "정확",
+"content": "도서관 리모델링 소식(전력과 무관)"
+}
+},
+{
+"id": "bfb9185e",
+"kind": "irrelevant",
+"truth": "none",
+"t_on": 4101,
+"dur": 12,
+"mw": 0.0,
+"lead": 6,
+"t_text": 4095,
+"when": "2022-06-20 21:00:00",
+"card": {
+"style": "방송 속보 자막",
+"specificity": "정확",
+"content": "시내버스 노선 개편 설명회 소식(전력과 무관)"
+}
+}
+]

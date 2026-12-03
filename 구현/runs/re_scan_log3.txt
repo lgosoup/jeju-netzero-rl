@@ -1,0 +1,12 @@
+trained in 1272s
+{'lam': 0.0, 'score': np.float64(586.69), 'curtail_rate': 0.0193, 're_share': 0.2134, 'co2': 1056961, 'reserve_short': 6698.7, 'unserved': 0.0}
+{'lam': 0.1, 'score': np.float64(981.16), 'curtail_rate': 0.0371, 're_share': 0.2611, 'co2': 951147, 'reserve_short': 6671.3, 'unserved': 0.0}
+{'lam': 0.2, 'score': np.float64(1437.28), 'curtail_rate': 0.0596, 're_share': 0.3054, 'co2': 857420, 'reserve_short': 6705.0, 'unserved': 0.0}
+{'lam': 0.3, 'score': np.float64(1938.57), 'curtail_rate': 0.088, 're_share': 0.345, 'co2': 778048, 'reserve_short': 6813.4, 'unserved': 0.0}
+{'lam': 0.4, 'score': np.float64(2434.93), 'curtail_rate': 0.1196, 're_share': 0.3802, 'co2': 709854, 'reserve_short': 7386.9, 'unserved': 0.0}
+{'lam': 0.5, 'score': np.float64(2926.44), 'curtail_rate': 0.1527, 're_share': 0.4113, 'co2': 652029, 'reserve_short': 7635.1, 'unserved': 0.0}
+{'lam': 0.6, 'score': np.float64(3396.72), 'curtail_rate': 0.1857, 're_share': 0.4389, 'co2': 603725, 'reserve_short': 8192.8, 'unserved': 0.0}
+{'lam': 0.7, 'score': np.float64(3872.99), 'curtail_rate': 0.2179, 're_share': 0.4634, 'co2': 562814, 'reserve_short': 7908.2, 'unserved': 0.0}
+{'lam': 0.8, 'score': np.float64(4298.0), 'curtail_rate': 0.249, 're_share': 0.4852, 'co2': 528302, 'reserve_short': 7520.8, 'unserved': 0.0}
+{'lam': 0.9, 'score': np.float64(4672.07), 'curtail_rate': 0.2794, 're_share': 0.5042, 'co2': 497840, 'reserve_short': 7097.5, 'unserved': 0.0}
+{'lam': 1.0, 'score': np.float64(4992.09), 'curtail_rate': 0.3085, 're_share': 0.5208, 'co2': 471341, 'reserve_short': 6697.0, 'unserved': 0.0}

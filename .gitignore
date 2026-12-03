@@ -1,0 +1,14 @@
+.env
+*.env
+__pycache__/
+*.pyc
+.pytest_cache/
+구현/data/raw/
+구현/data/processed/
+구현/data/packets*/
+구현/data/event_packets*/
+구현/data/rag/
+구현_순차/data/packets*/
+*.npy
+*.npz
+*.zip

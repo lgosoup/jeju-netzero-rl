@@ -1,0 +1,41 @@
+[
+ {
+  "name": "R0 rule",
+  "gain_vs_noflex": -16688.59,
+  "cost": 4870952.0,
+  "curtail_MWh": 29837.9,
+  "thermal_MWh": 421101.0,
+  "import_MWh": 2034883.0,
+  "co2_t": 1084137.0,
+  "reserve_short_MWh": 840636.2,
+  "unserved_MWh": 20.91,
+  "dr_MWh": 17573.6,
+  "eval_sec": 1.2
+ },
+ {
+  "name": "R1* best fixed MPC",
+  "gain_vs_noflex": 499.57,
+  "cost": 3152136.0,
+  "curtail_MWh": 23805.0,
+  "thermal_MWh": 737817.0,
+  "import_MWh": 1702793.0,
+  "co2_t": 1061706.0,
+  "reserve_short_MWh": 11916.6,
+  "unserved_MWh": 0.0,
+  "dr_MWh": 12586.9,
+  "eval_sec": 36.4
+ },
+ {
+  "name": "R3 RL-1 residual SAC+MPC",
+  "gain_vs_noflex": 504.27,
+  "cost": 3151666.0,
+  "curtail_MWh": 23795.0,
+  "thermal_MWh": 786242.0,
+  "import_MWh": 1654731.0,
+  "co2_t": 1059556.0,
+  "reserve_short_MWh": 9913.1,
+  "unserved_MWh": 0.0,
+  "dr_MWh": 12614.1,
+  "eval_sec": 49.4
+ }
+]

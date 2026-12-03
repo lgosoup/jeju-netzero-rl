@@ -1,0 +1,62 @@
+[
+ {
+  "forecaster": "persistence",
+  "policy": "R1*",
+  "perfect_h": 0,
+  "gain": 473.47,
+  "cost": 3154747.0,
+  "curtail_MWh": 23467.0,
+  "co2_t": 1062890.0,
+  "reserve_short_MWh": 14036.0,
+  "thermal_MWh": 712609.0,
+  "import_MWh": 1727782.0
+ },
+ {
+  "forecaster": "persistence",
+  "policy": "RL-1",
+  "perfect_h": 0,
+  "gain": 495.55,
+  "cost": 3152538.0,
+  "curtail_MWh": 23337.0,
+  "co2_t": 1060572.0,
+  "reserve_short_MWh": 11271.0,
+  "thermal_MWh": 762924.0,
+  "import_MWh": 1677618.0
+ },
+ {
+  "forecaster": "b2p",
+  "policy": "R1*",
+  "perfect_h": 0,
+  "gain": 336.45,
+  "cost": 3168449.0,
+  "curtail_MWh": 23792.0,
+  "co2_t": 1065944.0,
+  "reserve_short_MWh": 22288.0,
+  "thermal_MWh": 651211.0,
+  "import_MWh": 1789508.0
+ },
+ {
+  "forecaster": "b2p",
+  "policy": "RL-1",
+  "perfect_h": 0,
+  "gain": 408.56,
+  "cost": 3161237.0,
+  "curtail_MWh": 23304.0,
+  "co2_t": 1063830.0,
+  "reserve_short_MWh": 17833.0,
+  "thermal_MWh": 692690.0,
+  "import_MWh": 1747823.0
+ },
+ {
+  "forecaster": "b2p",
+  "policy": "RL-1",
+  "perfect_h": 24,
+  "gain": 1114.99,
+  "cost": 3090595.0,
+  "curtail_MWh": 18216.0,
+  "co2_t": 1067013.0,
+  "reserve_short_MWh": 2143.0,
+  "thermal_MWh": 468128.0,
+  "import_MWh": 1955021.0
+ }
+]

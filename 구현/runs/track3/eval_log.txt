@@ -1,0 +1,31 @@
+43 rain episodes 2024; 17 with numeric s=2; 1106 segments
+{
+ "always": {
+  "n": 43,
+  "sum": -0.263,
+  "win": 0.488,
+  "lose": 0.349
+ },
+ "rule_num_s2": {
+  "n": 17,
+  "sum": -4.539,
+  "win": 0.353,
+  "lose": 0.353,
+  "ci95": [
+   -14.22,
+   2.84
+  ]
+ },
+ "llm_s2": {
+  "n": 19,
+  "sum": -1.129,
+  "win": 0.474,
+  "lose": 0.316
+ },
+ "placebo_rule": {
+  "draws": 30,
+  "mean": 0.887,
+  "sd": 4.975,
+  "p_ge_rule": 0.867
+ }
+}

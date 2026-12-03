@@ -1,0 +1,57 @@
+prep done {'wind+': 1.39, 'demand+': 1.14, 'pv-': 0.66, 'demand-': 1.08, 'grid-': 1.63, 'pv+': 0.78, 'grid+': 0.98, 'wind-': 1.0} {'tr': 373, 'va': 139, 'te': 266}
+ "signal_times": {
+  "n": 405,
+  "best_sum": 216.56,
+  "best_pos": 0.98,
+  "per_knob": {
+   "beta_wind=0.5": -44.41,
+   "beta_wind=1.15": -45.97,
+   "sigma_wind=2.5": -17.74,
+   "beta_demand=0.9": -1475.89,
+   "beta_demand=1.1": -367.22,
+   "p_typhoon=0.3": -0.5,
+   "soc_floor=0.25": -29.21,
+   "soc_floor=0.5": -456.36,
+   "soc_cap=0.6": -67.61,
+   "soc_cap=0.3": -99.69,
+   "w_absorb=3.0": -1.04,
+   "res_add=60.0": -482.53,
+   "res_add=150.0": -3207.16,
+   "combo_surplus": -55.89,
+   "combo_shortage": -2875.33,
+   "combo_typhoon": -1794.29
+  }
+ },
+ "information_share_of_oracle": -0.167
+}
+prep done {'wind+': 1.24, 'pv-': 0.9, 'demand+': 1.07, 'demand-': 1.15, 'grid-': 1.78, 'pv+': 0.73, 'grid+': 1.0, 'wind-': 1.0} {'tr': 197, 'va': 44, 'te': 139}
+d+ {'g': 0.0, 'tr_sum': -0.0, 'tr_pos': 0.0, 'tr_neg': 0.0, 'tr_n_act': 2, 'va_sum': 0.0, 'va_pos': 0.0, 'va_neg': 0.0, 'va_n_act': 1}
+d+ {'g': 0.25, 'tr_sum': -1.452, 'tr_pos': 0.32, 'tr_neg': 0.289, 'tr_n_act': 120, 'va_sum': -1.463, 'va_pos': 0.182, 'va_neg': 0.318, 'va_n_act': 22}
+d+ {'g': 0.5, 'tr_sum': -3.244, 'tr_pos': 0.294, 'tr_neg': 0.315, 'tr_n_act': 120, 'va_sum': -2.062, 'va_pos': 0.205, 'va_neg': 0.295, 'va_n_act': 22}
+d+ {'g': 1.0, 'tr_sum': -11.471, 'tr_pos': 0.284, 'tr_neg': 0.325, 'tr_n_act': 121, 'va_sum': -1.947, 'va_pos': 0.25, 'va_neg': 0.25, 'va_n_act': 22}
+d- {'g': 0.0, 'tr_sum': -0.0, 'tr_pos': 0.0, 'tr_neg': 0.0, 'tr_n_act': 2, 'va_sum': 0.0, 'va_pos': 0.0, 'va_neg': 0.0, 'va_n_act': 1}
+d- {'g': 0.25, 'tr_sum': -0.406, 'tr_pos': 0.051, 'tr_neg': 0.071, 'tr_n_act': 26, 'va_sum': 1.082, 'va_pos': 0.136, 'va_neg': 0.023, 'va_n_act': 8}
+d- {'g': 0.5, 'tr_sum': 0.853, 'tr_pos': 0.066, 'tr_neg': 0.056, 'tr_n_act': 26, 'va_sum': 5.567, 'va_pos': 0.136, 'va_neg': 0.023, 'va_n_act': 8}
+d- {'g': 1.0, 'tr_sum': -5.402, 'tr_pos': 0.056, 'tr_neg': 0.066, 'tr_n_act': 26, 'va_sum': 12.039, 'va_pos': 0.136, 'va_neg': 0.023, 'va_n_act': 8}
+r {'g': 0.0, 'tr_sum': -0.0, 'tr_pos': 0.0, 'tr_neg': 0.0, 'tr_n_act': 2, 'va_sum': 0.0, 'va_pos': 0.0, 'va_neg': 0.0, 'va_n_act': 1}
+r {'g': 0.25, 'tr_sum': 0.018, 'tr_pos': 0.036, 'tr_neg': 0.056, 'tr_n_act': 20, 'va_sum': -0.504, 'va_pos': 0.205, 'va_neg': 0.159, 'va_n_act': 17}
+r {'g': 0.5, 'tr_sum': -2.099, 'tr_pos': 0.03, 'tr_neg': 0.061, 'tr_n_act': 20, 'va_sum': -5.864, 'va_pos': 0.114, 'va_neg': 0.25, 'va_n_act': 17}
+r {'g': 1.0, 'tr_sum': -21.369, 'tr_pos': 0.02, 'tr_neg': 0.071, 'tr_n_act': 20, 'va_sum': -19.676, 'va_pos': 0.0, 'va_neg': 0.364, 'va_n_act': 17}
+w {'g': 0.0, 'tr_sum': -0.0, 'tr_pos': 0.0, 'tr_neg': 0.0, 'tr_n_act': 2, 'va_sum': 0.0, 'va_pos': 0.0, 'va_neg': 0.0, 'va_n_act': 1}
+w {'g': 0.25, 'tr_sum': -0.638, 'tr_pos': 0.081, 'tr_neg': 0.117, 'tr_n_act': 41, 'va_sum': 0.018, 'va_pos': 0.114, 'va_neg': 0.045, 'va_n_act': 8}
+w {'g': 0.5, 'tr_sum': -1.513, 'tr_pos': 0.086, 'tr_neg': 0.112, 'tr_n_act': 41, 'va_sum': 0.08, 'va_pos': 0.114, 'va_neg': 0.045, 'va_n_act': 8}
+w {'g': 1.0, 'tr_sum': -3.4, 'tr_pos': 0.091, 'tr_neg': 0.107, 'tr_n_act': 41, 'va_sum': 0.12, 'va_pos': 0.091, 'va_neg': 0.068, 'va_n_act': 8}
+STATIC {'d+': 0.0, 'd-': 0.5, 'r': 0.0, 'w': 0.0} {'sum': 5.567, 'pos': 0.136, 'neg': 0.023, 'n_act': 8} {'sum': -2.062, 'pos': 0.022, 'neg': 0.05, 'n_act': 13}
+SC {'it': 0, 'train_best': 1.133, 'val': 2.61}
+SC {'it': 1, 'train_best': 1.427, 'val': 2.325}
+SC {'it': 2, 'train_best': 1.372, 'val': 2.698}
+SC {'it': 3, 'train_best': 1.175, 'val': 3.069}
+SC {'it': 4, 'train_best': 1.283, 'val': 0.942}
+SC {'it': 5, 'train_best': 1.428, 'val': 2.142}
+SC {'it': 6, 'train_best': 1.721, 'val': 0.708}
+SC {'it': 7, 'train_best': 1.982, 'val': 0.29}
+SC {'it': 8, 'train_best': 2.276, 'val': 0.429}
+SC {'it': 9, 'train_best': 2.17, 'val': 1.683}
+SC {'it': 10, 'train_best': 2.325, 'val': 0.774}
+SC {'it': 11, 'train_best': 2.727, 'val': -0.286}
+RESULT {"n": {"tr": 197, "va": 44, "te": 139}} static {'sum': -2.062, 'pos': 0.022, 'neg': 0.05, 'n_act': 13} sc {'sum': -2.062, 'pos': 0.022, 'neg': 0.05, 'n_act': 13}

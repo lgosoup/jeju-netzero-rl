@@ -1,0 +1,13 @@
+arb_s0 theta1 val 352.48 it 17
+arb_s1 theta1 val 352.27 it 22
+arb_s2 theta1 val 353.37 it 1
+old+theta0           val   358.06  test   595.58
+pers_s0+theta0       val   357.80  test   589.93
+arb_s0+theta0        val   348.72  test   605.23
+arb_s0+theta1        val   352.48  test   580.56
+pers_s1+theta0       val   344.89  test   580.67
+arb_s1+theta0        val   345.42  test   574.55
+arb_s1+theta1        val   352.27  test   571.57
+pers_s2+theta0       val   355.51  test   577.03
+arb_s2+theta0        val   350.57  test   585.91
+arb_s2+theta1        val   353.37  test   597.16

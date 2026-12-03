@@ -1,0 +1,46 @@
+{
+ "method": "rs",
+ "seed": 0,
+ "budget": 4000,
+ "signals": "_sonnet",
+ "val_best": 0.29,
+ "curve": [
+  {
+   "used": 1675,
+   "val": -5.541
+  },
+  {
+   "used": 2582,
+   "val": 0.29
+  },
+  {
+   "used": 3489,
+   "val": -7.942
+  },
+  {
+   "used": 4396,
+   "val": -4.718
+  }
+ ],
+ "chosen": "learned",
+ "test": {
+  "sum": 0.07,
+  "mean": 0.0003,
+  "pos": 0.432,
+  "neg": 0.492
+ },
+ "test_gate_by_channel": {
+  "wind": 0.001,
+  "pv": 0.012,
+  "demand": 0.027,
+  "grid": 0.001
+ },
+ "placebo": {
+  "sum": 0.03,
+  "mean": 0.0001,
+  "pos": 0.41,
+  "neg": 0.504
+ },
+ "rollouts": 4396,
+ "sec": 793
+}

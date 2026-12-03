@@ -1,0 +1,37 @@
+[
+ {
+  "alpha": 0.25,
+  "L": 6,
+  "gain": 659.52,
+  "reserve_short": 5495.0,
+  "curtail": 23164.0
+ },
+ {
+  "alpha": 0.5,
+  "L": 6,
+  "gain": 731.74,
+  "reserve_short": 1973.0,
+  "curtail": 23897.0
+ },
+ {
+  "alpha": 0.75,
+  "L": 6,
+  "gain": 761.85,
+  "reserve_short": 1050.0,
+  "curtail": 23420.0
+ },
+ {
+  "alpha": 0.9,
+  "L": 6,
+  "gain": 775.98,
+  "reserve_short": 972.0,
+  "curtail": 22730.0
+ },
+ {
+  "alpha": 0.5,
+  "L": 24,
+  "gain": 723.5,
+  "reserve_short": 2001.0,
+  "curtail": 24019.0
+ }
+]

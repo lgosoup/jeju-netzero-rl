@@ -1,0 +1,8 @@
+demand+  hit 0.40  chance 0.40  lift 1.01  n=2065
+demand-  hit 0.46  chance 0.37  lift 1.24  n=1508
+grid+    hit 0.28  chance 0.46  lift 0.61  n=121
+grid-    hit 0.56  chance 0.43  lift 1.31  n=240
+pv+      hit 0.33  chance 0.28  lift 1.17  n=141
+pv-      hit 0.15  chance 0.27  lift 0.55  n=244
+wind+    hit 0.34  chance 0.26  lift 1.32  n=204
+wind-    hit 0.38  chance 0.33  lift 1.17  n=92

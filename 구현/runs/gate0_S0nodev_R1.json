@@ -1,0 +1,54 @@
+[
+ {
+  "L": 0,
+  "gain": -81.83,
+  "cost": 3221126.0,
+  "curtail": 27286.0,
+  "reserve_short": 12900.0,
+  "co2": 1054316.0,
+  "startup": 16559.0,
+  "dev": 0.0,
+  "sec": 101,
+  "value_vs_base": 0.0,
+  "value_pct_of_flex_gain": 0.0
+ },
+ {
+  "L": 6,
+  "gain": 737.37,
+  "cost": 3137678.0,
+  "curtail": 18526.0,
+  "reserve_short": 2365.0,
+  "co2": 1047281.0,
+  "startup": 11300.0,
+  "dev": 0.0,
+  "sec": 101,
+  "value_vs_base": 819.2,
+  "value_pct_of_flex_gain": 1001.1
+ },
+ {
+  "L": 24,
+  "gain": 859.72,
+  "cost": 3122452.0,
+  "curtail": 18338.0,
+  "reserve_short": 3042.0,
+  "co2": 1055761.0,
+  "startup": 10912.0,
+  "dev": 0.0,
+  "sec": 98,
+  "value_vs_base": 941.55,
+  "value_pct_of_flex_gain": 1150.62
+ },
+ {
+  "L": 72,
+  "gain": 862.97,
+  "cost": 3122128.0,
+  "curtail": 18338.0,
+  "reserve_short": 3044.0,
+  "co2": 1056499.0,
+  "startup": 10708.0,
+  "dev": 0.0,
+  "sec": 94,
+  "value_vs_base": 944.8,
+  "value_pct_of_flex_gain": 1154.59
+ }
+]

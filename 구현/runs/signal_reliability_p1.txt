@@ -1,0 +1,8 @@
+demand+  hit 0.40  chance 0.38  lift 1.05  n=2065   | record-level lift 1.04 n=434
+demand-  hit 0.46  chance 0.37  lift 1.22  n=1508   | record-level lift 1.20 n=313
+grid+    hit 0.24  chance 0.31  lift 0.76  n=121   | record-level lift 1.43 n=23
+grid-    hit 0.53  chance 0.43  lift 1.22  n=240   | record-level lift 1.07 n=65
+pv+      hit 0.46  chance 0.40  lift 1.14  n=123   | record-level lift 1.17 n=30
+pv-      hit 0.33  chance 0.41  lift 0.81  n=163   | record-level lift 0.96 n=63
+wind+    hit 0.34  chance 0.25  lift 1.37  n=204   | record-level lift 1.23 n=57
+wind-    hit 0.07  chance 0.05  lift 1.20  n=92   | record-level lift 1.00 n=19

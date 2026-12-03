@@ -1,0 +1,5 @@
+oes 0 {'used': 1675, 'val': -13.233}
+oes 0 {'used': 2582, 'val': -11.962}
+oes 0 {'used': 3489, 'val': -10.806}
+oes 0 {'used': 4396, 'val': -9.448}
+RESULT {"method": "oes", "seed": 0, "val_best": 0.0, "chosen": "off", "test": {"sum": 0.0, "mean": 0.0, "pos": 0.0, "neg": 0.0}, "rollouts": 4396, "sec": 760}

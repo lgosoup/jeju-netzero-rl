@@ -1,0 +1,5 @@
+rs 0 {'used': 1675, 'val': -5.541}
+rs 0 {'used': 2582, 'val': 0.29}
+rs 0 {'used': 3489, 'val': -7.942}
+rs 0 {'used': 4396, 'val': -4.718}
+RESULT {"method": "rs", "seed": 0, "val_best": 0.29, "chosen": "learned", "test": {"sum": 0.07, "mean": 0.0003, "pos": 0.432, "neg": 0.492}, "rollouts": 4396, "sec": 793}

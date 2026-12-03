@@ -1,0 +1,26 @@
+[
+ {
+  "forecaster": "b2p:wind,demand",
+  "policy": "R1*",
+  "perfect_h": 0,
+  "gain": 557.63,
+  "cost": 3146331.0,
+  "curtail_MWh": 23163.0,
+  "co2_t": 1065312.0,
+  "reserve_short_MWh": 11705.0,
+  "thermal_MWh": 660273.0,
+  "import_MWh": 1779914.0
+ },
+ {
+  "forecaster": "b2p:wind,demand",
+  "policy": "RL-1",
+  "perfect_h": 0,
+  "gain": 575.15,
+  "cost": 3144578.0,
+  "curtail_MWh": 22797.0,
+  "co2_t": 1063361.0,
+  "reserve_short_MWh": 10306.0,
+  "thermal_MWh": 695540.0,
+  "import_MWh": 1744044.0
+ }
+]

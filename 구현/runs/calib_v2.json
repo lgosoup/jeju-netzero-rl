@@ -1,0 +1,38 @@
+[
+ {
+  "year": 2022,
+  "curtail_GWh": 5.11,
+  "curtail_hours": 99,
+  "curtail_days": 36,
+  "thermal_share": 0.478,
+  "import_share": 0.281,
+  "renew_share": 0.255,
+  "reserve_short_hours_pct": 8.64,
+  "unserved_MWh": 0.0,
+  "diesel_like_hours_pct": null
+ },
+ {
+  "year": 2023,
+  "curtail_GWh": 15.51,
+  "curtail_hours": 253,
+  "curtail_days": 78,
+  "thermal_share": 0.475,
+  "import_share": 0.275,
+  "renew_share": 0.268,
+  "reserve_short_hours_pct": 8.98,
+  "unserved_MWh": 0.0,
+  "diesel_like_hours_pct": null
+ },
+ {
+  "year": 2024,
+  "curtail_GWh": 22.44,
+  "curtail_hours": 245,
+  "curtail_days": 54,
+  "thermal_share": 0.493,
+  "import_share": 0.306,
+  "renew_share": 0.214,
+  "reserve_short_hours_pct": 10.18,
+  "unserved_MWh": 0.0,
+  "diesel_like_hours_pct": null
+ }
+]

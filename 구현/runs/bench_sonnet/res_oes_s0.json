@@ -1,0 +1,40 @@
+{
+ "method": "oes",
+ "seed": 0,
+ "budget": 4000,
+ "signals": "_sonnet",
+ "val_best": 0.0,
+ "curve": [
+  {
+   "used": 1675,
+   "val": -13.233
+  },
+  {
+   "used": 2582,
+   "val": -11.962
+  },
+  {
+   "used": 3489,
+   "val": -10.806
+  },
+  {
+   "used": 4396,
+   "val": -9.448
+  }
+ ],
+ "chosen": "off",
+ "test": {
+  "sum": 0.0,
+  "mean": 0.0,
+  "pos": 0.0,
+  "neg": 0.0
+ },
+ "test_gate_by_channel": {
+  "wind": 0.0,
+  "pv": 0.0,
+  "demand": 0.0,
+  "grid": 0.0
+ },
+ "rollouts": 4396,
+ "sec": 760
+}

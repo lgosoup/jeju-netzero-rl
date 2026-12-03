@@ -1,0 +1,67 @@
+[
+ {
+  "name": "R0 rule",
+  "gain_vs_noflex": 984.12,
+  "cost": 753607.0,
+  "curtail_MWh": 20465.3,
+  "curtail_hours": 247,
+  "thermal_extra_MWh": 2421695.8,
+  "co2_t": 1453017.5,
+  "dr_MWh": 16841.2,
+  "export_MWh": 34587.5,
+  "unserved_MWh": 0.0,
+  "eval_sec": 0.9
+ },
+ {
+  "name": "R1 MPC-only (soc_target .5)",
+  "gain_vs_noflex": 923.61,
+  "cost": 759659.0,
+  "curtail_MWh": 17734.6,
+  "curtail_hours": 240,
+  "thermal_extra_MWh": 2445721.4,
+  "co2_t": 1467432.9,
+  "dr_MWh": 11530.2,
+  "export_MWh": 53458.3,
+  "unserved_MWh": 0.0,
+  "eval_sec": 18.2
+ },
+ {
+  "name": "R1b MPC-only (soc_target .1)",
+  "gain_vs_noflex": 999.37,
+  "cost": 752083.0,
+  "curtail_MWh": 17185.9,
+  "curtail_hours": 234,
+  "thermal_extra_MWh": 2432899.5,
+  "co2_t": 1459739.7,
+  "dr_MWh": 11463.2,
+  "export_MWh": 54420.0,
+  "unserved_MWh": 0.0,
+  "eval_sec": 16.9
+ },
+ {
+  "name": "R2 SAC-only",
+  "gain_vs_noflex": 836.09,
+  "cost": 768411.0,
+  "curtail_MWh": 20455.6,
+  "curtail_hours": 241,
+  "thermal_extra_MWh": 2454970.7,
+  "co2_t": 1472982.4,
+  "dr_MWh": 17942.1,
+  "export_MWh": 48053.3,
+  "unserved_MWh": 0.0,
+  "eval_sec": 7.4
+ },
+ {
+  "name": "R3 SAC+MPC (RL-1)",
+  "gain_vs_noflex": 731.18,
+  "cost": 778902.0,
+  "curtail_MWh": 22731.9,
+  "curtail_hours": 266,
+  "thermal_extra_MWh": 2472572.1,
+  "co2_t": 1483543.2,
+  "dr_MWh": 12402.7,
+  "export_MWh": 49765.5,
+  "unserved_MWh": 0.0,
+  "eval_sec": 40.8
+ }
+]

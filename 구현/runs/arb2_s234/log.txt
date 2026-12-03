@@ -1,0 +1,27 @@
+state 2 val 342.88 it 22
+state 3 val 347.23 it 6
+state 4 val 345.54 it 15
+llm 2 val 354.93 it 19
+llm 3 val 356.05 it 23
+llm 4 val 347.92 it 3
+raw 2 val 358.06 it 19
+raw 3 val 357.18 it 8
+raw 4 val 345.93 it 20
+placebo 2 val 335.19 it 1
+placebo 3 val 351.39 it 23
+placebo 4 val 341.93 it 7
+persistence            val   329.02  test   495.84
+hand_wind_demand       val   324.00  test   557.50
+b2p_all                val   310.55  test   524.09
+state_s2               val   342.88  test   527.72
+state_s3               val   347.23  test   579.13
+state_s4               val   345.54  test   539.68
+llm_s2                 val   354.93  test   575.51
+llm_s3                 val   356.05  test   567.05
+llm_s4                 val   347.92  test   565.58
+raw_s2                 val   358.06  test   595.58
+raw_s3                 val   357.18  test   608.83
+raw_s4                 val   345.93  test   564.57
+placebo_s2             val   335.19  test   590.15
+placebo_s3             val   351.39  test   572.45
+placebo_s4             val   341.93  test   533.59

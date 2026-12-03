@@ -1,0 +1,29 @@
+{
+ "n": 319,
+ "grid_best_sum": 25.64,
+ "foresight_sum": 96.85,
+ "share_captured": 0.265,
+ "decisions_with_positive_best": 0.307,
+ "by_channel": {
+  "wind": {
+   "n": 53,
+   "grid_best": 1.92,
+   "foresight": 6.08
+  },
+  "pv": {
+   "n": 90,
+   "grid_best": 4.36,
+   "foresight": 18.34
+  },
+  "demand": {
+   "n": 260,
+   "grid_best": 22.35,
+   "foresight": 88.07
+  },
+  "grid": {
+   "n": 91,
+   "grid_best": 5.63,
+   "foresight": 20.41
+  }
+ }
+}

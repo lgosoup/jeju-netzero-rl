@@ -1,0 +1,26 @@
+{
+ "method": "ppo",
+ "seed": 0,
+ "budget": 600,
+ "signals": "haiku",
+ "val_best": 0.449,
+ "curve": [
+  {
+   "used": 505,
+   "val": -0.678
+  },
+  {
+   "used": 882,
+   "val": 0.449
+  }
+ ],
+ "chosen": "learned",
+ "test": {
+  "sum": -17.6,
+  "mean": -0.0552,
+  "pos": 0.37,
+  "neg": 0.52
+ },
+ "rollouts": 882,
+ "sec": 264
+}

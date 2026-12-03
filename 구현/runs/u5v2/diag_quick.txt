@@ -1,0 +1,5 @@
+train best first10/last10 -0.028 0.027 mean last10 0.001
+val {'cma_best': -1.4356951783758947, 'cma_mean': -0.41498166182373597, 'off': 2.695294099019918e-09} n {'train': 727, 'val': 249, 'test': 319}
+train 727 {'demand+': 0.45, 'demand-': 0.32, 'grid+': 0.06, 'grid-': 0.02, 'pv+': 0.02, 'pv-': 0.04, 'wind+': 0.08, 'wind-': 0.01}
+val 256 {'demand+': 0.58, 'demand-': 0.18, 'grid+': 0.05, 'grid-': 0.03, 'pv+': 0.04, 'pv-': 0.06, 'wind+': 0.04, 'wind-': 0.02}
+test 316 {'demand+': 0.52, 'demand-': 0.19, 'grid+': 0.03, 'grid-': 0.06, 'pv+': 0.05, 'pv-': 0.09, 'wind+': 0.05, 'wind-': 0.02}

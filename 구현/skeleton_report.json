@@ -1,0 +1,283 @@
+{
+ "n_docs": 191,
+ "n_decisions": 16,
+ "events": [
+  [
+   "rumor",
+   204,
+   false
+  ],
+  [
+   "grid_notice",
+   514,
+   true
+  ],
+  [
+   "typhoon",
+   558,
+   true
+  ],
+  [
+   "holiday",
+   888,
+   true
+  ],
+  [
+   "grid_notice",
+   898,
+   true
+  ],
+  [
+   "grid_notice",
+   946,
+   true
+  ],
+  [
+   "holiday",
+   1008,
+   true
+  ],
+  [
+   "typhoon",
+   1014,
+   true
+  ],
+  [
+   "typhoon",
+   1158,
+   true
+  ],
+  [
+   "rumor",
+   1212,
+   false
+  ],
+  [
+   "grid_notice",
+   1306,
+   true
+  ]
+ ],
+ "sec_per_env_step": 0.0111,
+ "sum_dJ_vs_B0": {
+  "B0 (no info)": 0.0,
+  "B2 fixed rule": -2.4761,
+  "B3 global trust a=0.5": -1.5777,
+  "Proposed M(x,C) [CEM]": -0.0739
+ },
+ "K1_reliability": {
+  "wind": 1.0,
+  "pv": 0.0,
+  "demand": 1.0,
+  "grid": 0.8
+ },
+ "K2_importance_by_channel": {
+  "wind": -0.0007,
+  "pv": 0.0,
+  "demand": -0.0013,
+  "grid": -0.0022
+ },
+ "promoted": [],
+ "obs_dim_unchanged_after_promotion": true,
+ "decisions": [
+  {
+   "t": 168,
+   "soc": 0.76,
+   "a_on": [
+    "grid2"
+   ],
+   "D": {
+    "soc_floor": 0.006
+   },
+   "dJ": 0.0
+  },
+  {
+   "t": 478,
+   "soc": 0.76,
+   "a_on": [
+    "grid2"
+   ],
+   "D": {
+    "w_absorb": 1.076
+   },
+   "dJ": -0.0301
+  },
+  {
+   "t": 522,
+   "soc": 0.81,
+   "a_on": [],
+   "D": {
+    "beta_wind": 0.991,
+    "sigma_wind": 1.075,
+    "p_typhoon": 0.001
+   },
+   "dJ": 0.0512
+  },
+  {
+   "t": 539,
+   "soc": 0.06,
+   "a_on": [
+    "wind1"
+   ],
+   "D": {
+    "beta_wind": 0.981,
+    "sigma_wind": 1.71,
+    "p_typhoon": 0.008
+   },
+   "dJ": -0.0356
+  },
+  {
+   "t": 852,
+   "soc": 0.75,
+   "a_on": [
+    "demand2"
+   ],
+   "D": {
+    "beta_demand": 1.006
+   },
+   "dJ": 0.0112
+  },
+  {
+   "t": 862,
+   "soc": 0.75,
+   "a_on": [
+    "demand2",
+    "grid2"
+   ],
+   "D": {
+    "beta_demand": 1.004,
+    "w_absorb": 1.058
+   },
+   "dJ": -0.0033
+  },
+  {
+   "t": 910,
+   "soc": 0.75,
+   "a_on": [
+    "demand0",
+    "demand2",
+    "grid2"
+   ],
+   "D": {
+    "beta_demand": 1.012,
+    "w_absorb": 1.067
+   },
+   "dJ": 0.0158
+  },
+  {
+   "t": 913,
+   "soc": 0.48,
+   "a_on": [
+    "grid2"
+   ],
+   "D": {
+    "w_absorb": 1.096
+   },
+   "dJ": -0.0227
+  },
+  {
+   "t": 923,
+   "soc": 0.63,
+   "a_on": [
+    "grid2"
+   ],
+   "D": {
+    "w_absorb": 1.133
+   },
+   "dJ": 0.0001
+  },
+  {
+   "t": 972,
+   "soc": 0.6,
+   "a_on": [
+    "demand2"
+   ],
+   "D": {
+    "beta_demand": 1.006
+   },
+   "dJ": -0.0001
+  },
+  {
+   "t": 978,
+   "soc": 0.77,
+   "a_on": [],
+   "D": {
+    "beta_wind": 0.993,
+    "sigma_wind": 1.073,
+    "beta_demand": 1.003,
+    "p_typhoon": 0.001
+   },
+   "dJ": -0.0
+  },
+  {
+   "t": 1033,
+   "soc": 0.75,
+   "a_on": [
+    "wind0"
+   ],
+   "D": {
+    "beta_wind": 0.971,
+    "sigma_wind": 1.199,
+    "p_typhoon": 0.004
+   },
+   "dJ": 0.0
+  },
+  {
+   "t": 1122,
+   "soc": 0.75,
+   "a_on": [],
+   "D": {
+    "beta_wind": 0.993,
+    "sigma_wind": 1.066
+   },
+   "dJ": -0.0605
+  },
+  {
+   "t": 1176,
+   "soc": 0.76,
+   "a_on": [
+    "wind0",
+    "grid2"
+   ],
+   "D": {
+    "beta_wind": 0.963,
+    "sigma_wind": 1.194,
+    "p_typhoon": 0.004,
+    "soc_floor": 0.007
+   },
+   "dJ": 0.0
+  },
+  {
+   "t": 1183,
+   "soc": 0.76,
+   "a_on": [
+    "grid2"
+   ],
+   "D": {
+    "soc_floor": 0.009
+   },
+   "dJ": 0.0
+  },
+  {
+   "t": 1270,
+   "soc": 0.76,
+   "a_on": [
+    "grid2"
+   ],
+   "D": {
+    "w_absorb": 1.069
+   },
+   "dJ": 0.0
+  }
+ ],
+ "timing_sec": {
+  "data+corpus": 0.01,
+  "info layer (C for all hours)": 0.04,
+  "S1 RL-1 SAC 5000 steps": 57.51,
+  "B0 reference rollout": 3.85,
+  "S2 RL-2 CEM": 87.95,
+  "baselines B2/B3/Proposed": 22.26,
+  "feedback + promotion + RL-1 retrain": 2.37
+ },
+ "total_sec": 174.0
+}
